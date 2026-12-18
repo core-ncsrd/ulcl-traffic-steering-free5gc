@@ -10,8 +10,8 @@ A compact repository for free5GC ULCL (Uplink Classifier) traffic steering imple
 
 ## Guides
 
-- **Bare metal guide** — implementation and patch notes: https://costasgk.github.io/ulcl-traffic-steering-free5gc/index.html
-- **Kubernetes guide** — Helm deployment and cluster setup: https://costasgk.github.io/ulcl-traffic-steering-free5gc/k8s-guide.html
+- **Bare metal guide** — implementation and patch notes: https://core-ncsrd.github.io/ulcl-traffic-steering-free5gc/index.html
+- **Kubernetes guide** — Helm deployment and cluster setup: https://core-ncsrd.github.io/ulcl-traffic-steering-free5gc/k8s-guide.html
 
 ## Bare-Metal Cold Start GUI
 
